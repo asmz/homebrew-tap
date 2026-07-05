@@ -5,21 +5,21 @@
 class Agedir < Formula
   desc "age encryption-based secret file manager"
   homepage "https://github.com/asmz/agedir"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/asmz/agedir/releases/download/v1.1.0/agedir_1.1.0_darwin_amd64.tar.gz"
-      sha256 "83800a5fef53d93500c77250f42625c2571a5df6d7b5a85ed6f8546c04810642"
+      url "https://github.com/asmz/agedir/releases/download/v1.2.0/agedir_1.2.0_darwin_amd64.tar.gz"
+      sha256 "4520ae4cf29316b77421c1bb57767ee59e67c3e501c6f009c2c0a7212d473af4"
 
       define_method(:install) do
         bin.install "agedir"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/asmz/agedir/releases/download/v1.1.0/agedir_1.1.0_darwin_arm64.tar.gz"
-      sha256 "401899dc81b6f8ea1f587ed3b7a4b118bdb23867c0584c982fc8b80b5b38353e"
+      url "https://github.com/asmz/agedir/releases/download/v1.2.0/agedir_1.2.0_darwin_arm64.tar.gz"
+      sha256 "7dd80275f3fef195ca5a9f87564f13091f4da9d08962b8de049d568111a519af"
 
       define_method(:install) do
         bin.install "agedir"
@@ -29,15 +29,15 @@ class Agedir < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/asmz/agedir/releases/download/v1.1.0/agedir_1.1.0_linux_amd64.tar.gz"
-      sha256 "c9b9753d6c435075d015a72a1bda96e3211103dbf024137bec03dac5b1284715"
+      url "https://github.com/asmz/agedir/releases/download/v1.2.0/agedir_1.2.0_linux_amd64.tar.gz"
+      sha256 "1b632daa60e2167e6d0b955ccdc5cecd6367f6a321903a9dd7e03be047a18bd7"
       define_method(:install) do
         bin.install "agedir"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/asmz/agedir/releases/download/v1.1.0/agedir_1.1.0_linux_arm64.tar.gz"
-      sha256 "5e0a7da05a855d1be3a04dcc9223c7bf50e97616f9ed98d92557567af6f6d7e5"
+      url "https://github.com/asmz/agedir/releases/download/v1.2.0/agedir_1.2.0_linux_arm64.tar.gz"
+      sha256 "f605803a6a18525c13e6bee95eb25f7ebe0597e03334c78cb40c8acb23e952ae"
       define_method(:install) do
         bin.install "agedir"
       end
