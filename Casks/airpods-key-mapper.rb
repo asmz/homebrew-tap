@@ -1,6 +1,6 @@
 cask "airpods-key-mapper" do
-  version "0.1.2"
-  sha256 "f670ecadf229796aca1ef72e729e52c59fe9a56a0b579c982d71bb84b3b25d83"
+  version "1.0.0"
+  sha256 "e64fe7ac4508ad91ea6179cace373beffe0ad63a6b3ed8ea771cb05dcfc8ab63"
 
   url "https://github.com/asmz/airpods-key-mapper/releases/download/v#{version}/AirPodsKeyMapper-#{version}.zip"
   name "AirPods Key Mapper"
